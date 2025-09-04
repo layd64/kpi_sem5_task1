@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Елементи інтерфейсу - приклади. Бураков Станіслав ІП-34</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1>Елементи інтерфейсу - приклади<br>Бураков Станіслав ІП-34</br></h1>
+    <section id="radiobutton" class="control-section">
+      <h2>1. Радіокнопка</h2>
+      <p>Радіокнопки дозволяють обрати лише один варіант із невеликого списку.</p>
+      <div class="example">
+        <h3>Приклад 1: Оберіть розмір</h3>
+        <label><input type="radio" name="size" value="s"> Малий</label>
+        <label><input type="radio" name="size" value="m" checked> Середній</label>
+        <label><input type="radio" name="size" value="l"> Великий</label>
+      </div>
+      <div class="example">
+        <h3>Приклад 2: Спосіб оплати (в рядок)</h3>
+        <label><input type="radio" name="pay" value="card" checked> Картка</label>
+        <label><input type="radio" name="pay" value="cash"> Готівка</label>
+        <label><input type="radio" name="pay" value="paypal"> PayPal</label>
+      </div>
+      <div class="example">
+        <h3>Приклад 3: Один варіант вимкнено</h3>
+        <label><input type="radio" name="ship" value="standard" checked> Стандартна</label>
+        <label><input type="radio" name="ship" value="express" disabled> Експрес (недоступно)</label>
+      </div>
+    </section>
+
+    <section id="checkbox" class="control-section">
+      <h2>2. Прапорець</h2>
+      <p>Прапорці дозволяють обрати нуль, один або кілька варіантів.</p>
+      <div class="example">
+        <h3>Приклад 1: Оберіть начинки</h3>
+        <label><input type="checkbox" name="t1" checked> Сир</label>
+        <label><input type="checkbox" name="t2"> Гриби</label>
+        <label><input type="checkbox" name="t3"> Оливки</label>
+      </div>
+      <div class="example">
+        <h3>Приклад 2: Налаштування розсилки</h3>
+        <label><input type="checkbox" name="news-weekly" checked> Щотижневі оновлення</label>
+        <label><input type="checkbox" name="news-promos"> Промоакції</label>
+      </div>
+      <div class="example">
+        <h3>Приклад 3: Прапорець вимкнено</h3>
+        <label><input type="checkbox" name="beta" disabled> Увійти до бета-програми (закрито)</label>
+      </div>
+    </section>
+
+    <section id="text-input" class="control-section">
+      <h2>3. Текстове поле</h2>
+      <p>Текстові поля дозволяють вводити довільний текст.</p>
+      <div class="example">
+        <h3>Приклад 1: Ім’я (текст)</h3>
+        <label for="name-input">Повне ім’я</label>
+        <input id="name-input" type="text" placeholder="Введіть ваше ім’я">
+      </div>
+      <div class="example">
+        <h3>Приклад 2: Електронна пошта</h3>
+        <label for="email-input">Адреса електронної пошти</label>
+        <input id="email-input" type="email" placeholder="name@example.com">
+      </div>
+      <div class="example">
+        <h3>Приклад 3: Пароль</h3>
+        <label for="pass-input">Пароль</label>
+        <input id="pass-input" type="password" placeholder="••••••••">
+      </div>
+    </section>
+
+    <section id="tabs" class="control-section">
+      <h2>4. Вкладки</h2>
+      <p>Вкладки показують один розділ за раз. Тут використано лише HTML і CSS.</p>
+      <div class="example">
+        <h3>Приклад 1: Три вкладки</h3>
+        <div class="tabs">
+          <input type="radio" name="tabs1" id="tab1-1" checked>
+          <label for="tab1-1">Головна</label>
+          <input type="radio" name="tabs1" id="tab1-2">
+          <label for="tab1-2">Профіль</label>
+          <input type="radio" name="tabs1" id="tab1-3">
+          <label for="tab1-3">Налаштування</label>
+          <div class="tab-content" data-tab="tab1-1">
+            <p>Ласкаво просимо на вкладку «Головна».</p>
+          </div>
+          <div class="tab-content" data-tab="tab1-2">
+            <p>Тут відображається інформація вашого профілю.</p>
+          </div>
+          <div class="tab-content" data-tab="tab1-3">
+            <p>Тут можна змінити налаштування.</p>
+          </div>
+        </div>
+      </div>
+      <div class="example">
+        <h3>Приклад 2: Дві вкладки</h3>
+        <div class="tabs">
+          <input type="radio" name="tabs2" id="tab2-1" checked>
+          <label for="tab2-1">Опис</label>
+          <input type="radio" name="tabs2" id="tab2-2">
+          <label for="tab2-2">Відгуки</label>
+          <div class="tab-content" data-tab="tab2-1">
+            <p>Короткий опис товару.</p>
+          </div>
+          <div class="tab-content" data-tab="tab2-2">
+            <p>Ще немає відгуків.</p>
+          </div>
+        </div>
+      </div>
+      <div class="example">
+        <h3>Приклад 3: Компактні вкладки</h3>
+        <div class="tabs tabs-compact">
+          <input type="radio" name="tabs3" id="tab3-1" checked>
+          <label for="tab3-1">A</label>
+          <input type="radio" name="tabs3" id="tab3-2">
+          <label for="tab3-2">B</label>
+          <div class="tab-content" data-tab="tab3-1">
+            <p>Вміст A</p>
+          </div>
+          <div class="tab-content" data-tab="tab3-2">
+            <p>Вміст B</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="button" class="control-section">
+      <h2>5. Кнопка</h2>
+      <p>Кнопки виконують дії, наприклад надіслати, зберегти або скасувати.</p>
+      <div class="example">
+        <h3>Приклад 1: Основна кнопка</h3>
+        <button type="button">Зберегти</button>
+      </div>
+      <div class="example">
+        <h3>Приклад 2: Другорядна кнопка</h3>
+        <button class="btn-secondary" type="button">Скасувати</button>
+      </div>
+      <div class="example">
+        <h3>Приклад 3: Кнопка вимкнена</h3>
+        <button type="button" disabled>Обробка…</button>
+      </div>
+    </section>
+
+    <section id="text-label" class="control-section">
+      <h2>6. Текстова мітка</h2>
+      <p>Мітки називають поля вводу та покращують доступність, пов’язуючи їх.</p>
+      <div class="example">
+        <h3>Приклад 1: Мітка, пов’язана з полем</h3>
+        <label for="age-input">Вік</label>
+        <input id="age-input" type="number" min="0" placeholder="18">
+      </div>
+      <div class="example">
+        <h3>Приклад 2: Вбудована мітка</h3>
+        <label><input type="checkbox"> Я погоджуюсь з умовами</label>
+      </div>
+      <div class="example">
+        <h3>Приклад 3: Окрема текстова мітка</h3>
+        <span class="text-label">Ім’я користувача</span>
+      </div>
+    </section>
+
+    <section id="link" class="control-section">
+      <h2>7. Посилання</h2>
+      <p>Посилання переходять на іншу сторінку або місце.</p>
+      <div class="example">
+        <h3>Приклад 1: Звичайне посилання</h3>
+        <a href="https://example.com" target="_blank" rel="noreferrer">Відвідати example.com</a>
+      </div>
+      <div class="example">
+        <h3>Приклад 2: Посилання як кнопка</h3>
+        <a class="btn-link" href="#top">Назад нагору</a>
+      </div>
+      <div class="example">
+        <h3>Приклад 3: Якір на сторінці</h3>
+        <a href="#data-grid">Перейти до таблиці даних</a>
+      </div>
+    </section>
+
+    <section id="tooltip" class="control-section">
+      <h2>8. Підказка</h2>
+      <p>Підказки показують додаткову інформацію при наведенні або фокусі.</p>
+      <div class="example">
+        <h3>Приклад 1: Використання атрибута title</h3>
+        <button title="Зберігає ваші зміни">Зберегти (наведіть)</button>
+      </div>
+      <div class="example">
+        <h3>Приклад 2: Проста CSS-підказка</h3>
+        <span class="tip" data-tip="Це корисна підказка!">Наведіть на мене</span>
+      </div>
+      <div class="example">
+        <h3>Приклад 3: Підказка для поля вводу</h3>
+        <label for="tax-id">Податковий номер</label>
+        <input id="tax-id" type="text" placeholder="123-45-6789" title="Введіть податковий номер без пробілів">
+      </div>
+    </section>
+
+    <section id="dropdown" class="control-section">
+      <h2>9. Розкривний список</h2>
+      <p>Розкривний список дозволяє обрати елемент зі списку.</p>
+      <div class="example">
+        <h3>Приклад 1: Базовий список</h3>
+        <label for="country">Країна</label>
+        <select id="country">
+          <option>США</option>
+          <option>Канада</option>
+          <option>Велика Британія</option>
+        </select>
+      </div>
+      <div class="example">
+        <h3>Приклад 2: З групами</h3>
+        <label for="city">Місто</label>
+        <select id="city">
+          <optgroup label="США">
+            <option>Нью-Йорк</option>
+            <option>Чикаго</option>
+          </optgroup>
+          <optgroup label="Канада">
+            <option>Торонто</option>
+            <option>Ванкувер</option>
+          </optgroup>
+        </select>
+      </div>
+      <div class="example">
+        <h3>Приклад 3: Мультивибір</h3>
+        <label for="skills">Навички</label>
+        <select id="skills" multiple size="3">
+          <option>HTML</option>
+          <option>CSS</option>
+          <option>JavaScript</option>
+          <option>Python</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="data-grid" class="control-section">
+      <h2>10. Таблиця даних</h2>
+      <p>Таблиця даних показує інформацію у рядках і стовпцях. Тут використано прості таблиці.</p>
+      <div class="example">
+        <h3>Приклад 1: Таблиця користувачів</h3>
+        <table class="data-grid">
+          <thead>
+            <tr>
+              <th>Ім’я</th>
+              <th>Роль</th>
+              <th>Статус</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Alice</td>
+              <td>Адміністратор</td>
+              <td>Активний</td>
+            </tr>
+            <tr>
+              <td>Bob</td>
+              <td>Редактор</td>
+              <td>Активний</td>
+            </tr>
+            <tr>
+              <td>Carol</td>
+              <td>Користувач</td>
+              <td>Запрошено</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="example">
+        <h3>Приклад 2: Товари (смугаста)</h3>
+        <table class="data-grid striped">
+          <thead>
+            <tr>
+              <th>Товар</th>
+              <th>Ціна</th>
+              <th>В наявності</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Блокнот</td>
+              <td>$4.50</td>
+              <td>Так</td>
+            </tr>
+            <tr>
+              <td>Ручка</td>
+              <td>$1.20</td>
+              <td>Ні</td>
+            </tr>
+            <tr>
+              <td>Горнятко</td>
+              <td>$6.00</td>
+              <td>Так</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="example">
+        <h3>Приклад 3: Компактна таблиця даних</h3>
+        <table class="data-grid compact">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Значення</th>
+              <th>Примітка</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>123</td>
+              <td>Зразок</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>456</td>
+              <td>Ще</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Код для роботи вкладок. Змінює видимий контент залежно від вибраної вкладки.
+    document.querySelectorAll('.tabs').forEach(function(tabs) {
+      function update() {
+        var inputs = tabs.querySelectorAll('input[type="radio"]');
+        var contents = tabs.querySelectorAll('.tab-content');
+        contents.forEach(function(c){ c.style.display = 'none'; });
+        inputs.forEach(function(i){
+          if (i.checked) {
+            contents.forEach(function(c){
+              if (c.getAttribute('data-tab') === i.id) {
+                c.style.display = 'block';
+              }
+            });
+          }
+        });
+      }
+      tabs.addEventListener('change', update);
+      update();
+    });
+  </script>
+</body>
+</html>
+
